@@ -1,0 +1,12 @@
+fortify/
+│
+├── index.html
+├── style.css
+├── script.js
+├── dashboard.html
+├── admin.html
+├── withdraw.html
+├── login.html
+├── signup.html
+└── images/
+     └── (your logos or pictures here)
